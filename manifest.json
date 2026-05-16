@@ -1,0 +1,18 @@
+{
+  "manifest_version": "0.1",
+  "name": "@dpm-tools/mcp-http-inspect",
+  "display_name": "HTTP Inspect",
+  "version": "0.1.0",
+  "description": "5 HTTP / REST debugging tools: send requests, compare two responses, inspect CORS preflight, decode JWT from Authorization header, explain status codes.",
+  "long_description": "Stop pasting curl output into Claude. This server lets Claude/Cursor actually make and inspect HTTP requests, with safety defaults (read-only by default; mutations require explicit allowlist).",
+  "author": { "name": "dpm", "url": "https://github.com/jeffereychown-Max/mcp-http-inspect" },
+  "license": "MIT",
+  "icon": "icon.png",
+  "categories": ["developer-tools", "utilities"],
+  "server": {
+    "type": "node",
+    "entry_point": "src/index.ts",
+    "mcp_config": { "command": "node", "args": ["--experimental-strip-types", "src/index.ts"] }
+  },
+  "tools_summary": "5 tools: request (GET/HEAD only by default; allow_mutations enables POST/PUT/PATCH/DELETE), compare_responses, inspect_cors, decode_jwt_from_header, explain_status."
+}

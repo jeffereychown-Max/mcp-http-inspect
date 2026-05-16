@@ -1,0 +1,19 @@
+{
+  "name": "@dpm-tools/mcp-http-inspect",
+  "version": "0.1.0",
+  "description": "MCP server with 5 HTTP/REST debugging tools: request, compare_responses, inspect_cors, decode_jwt_from_header, explain_status. Free, MIT.",
+  "type": "module",
+  "main": "src/index.ts",
+  "bin": { "mcp-http-inspect": "src/index.ts" },
+  "scripts": {
+    "start": "node --experimental-strip-types src/index.ts",
+    "inspect": "npx @modelcontextprotocol/inspector node --experimental-strip-types src/index.ts"
+  },
+  "engines": { "node": ">=22.18.0" },
+  "keywords": ["mcp", "mcp-server", "model-context-protocol", "claude", "http", "rest", "api", "debugging", "cors", "jwt"],
+  "license": "MIT",
+  "author": "dpm (digital product mill)",
+  "repository": { "type": "git", "url": "https://github.com/jeffereychown-Max/mcp-http-inspect" },
+  "publishConfig": { "access": "public" },
+  "dependencies": { "@modelcontextprotocol/sdk": "^1.0.0" }
+}
